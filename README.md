@@ -75,5 +75,5 @@ The dataset is synthetic and does not represent actual measurements from a speci
 
 ## Author
 
-M.Sc. Scientific Instrumentation  
-B.Tech Mechanical Engineering
+M.Sc. in Scientific Instrumentation  
+B.Tech in Mechanical Engineering
